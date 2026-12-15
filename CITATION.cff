@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: Please cite the versioned Zenodo dataset when using this code or the archived
+  research outputs.
+title: 'Transcriptomics and Systems Biology of Helicobacter pylori-Positive Gastric
+  Cancer: Research Data, Computational Scripts, and Reproducibility Resources'
+type: dataset
+authors:
+- family-names: Mottaghi-Dastjerdi
+  given-names: Negar
+  affiliation: Iran University of Medical Sciences
+  orcid: https://orcid.org/0000-0001-8386-774X
+- family-names: Yaghoot
+  given-names: Ghazaleh
+- family-names: Montazeri
+  given-names: Hamed
+- family-names: Soltany-Rezaee-Rad
+  given-names: Mohammad
+- family-names: Hajivand
+  given-names: Setareh
+contact:
+- family-names: Mottaghi-Dastjerdi
+  given-names: Negar
+  affiliation: Iran University of Medical Sciences
+  orcid: https://orcid.org/0000-0001-8386-774X
+  email: mottaghi.n@iums.ac.ir
+version: 1.0.0
+keywords:
+- gastric cancer
+- Helicobacter pylori
+- single-cell transcriptomics
+- systems biology
+- reproducibility
+doi: 10.5281/zenodo.25221576
+url: https://doi.org/10.5281/zenodo.25221576
+repository-code: https://github.com/negmot/Hp-Gastric-Cancer-Transcriptomics
